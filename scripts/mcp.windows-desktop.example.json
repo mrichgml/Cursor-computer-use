@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "windows-desktop": {
+      "command": "C:\\Users\\YOUR_USER\\.local\\bin\\uvx.exe",
+      "args": ["windows-mcp", "serve"]
+    }
+  }
+}

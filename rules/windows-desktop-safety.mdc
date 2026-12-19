@@ -1,0 +1,14 @@
+---
+description: Safety rules when Windows-MCP desktop tools are available
+alwaysApply: true
+---
+
+When Windows desktop tools (`windows-desktop` or plugin Windows-MCP) are available:
+
+- Treat the interactive Windows session as high privilege. Screenshot and list windows before clicking or typing.
+- Prefer observe tools (`Screenshot`, `Snapshot`, `DisplayInventory`, `ControlStatus`) until the user asks for input.
+- Ask for confirmation before `Click`, `Type`, `Shortcut`, `App`, clipboard, process, filesystem, registry, or PowerShell tools unless the user already approved that class of action.
+- Never type secrets, tokens, or passwords into windows.
+- Drive the desktop from one computer-use client at a time. If the user takes the mouse or uses the Windows-MCP takeover hotkey, stop and hand control back (`ControlStatus` with release when available).
+- Stay out of UAC / elevated prompts, banking apps, and anti-cheat unless the user explicitly expands scope and is at the keyboard.
+- Rider ACP and My Machines load `%USERPROFILE%\.cursor\mcp.json`. A Cursor plugin install does not by itself unlock those surfaces.

@@ -1,0 +1,13 @@
+{
+  "name": "cursor-computer-use",
+  "displayName": "Cursor computer use (Windows)",
+  "version": "0.1.0",
+  "description": "Windows-MCP desktop control for Cursor: local stdio server, safety rule, and how-to-ask skill. Rider ACP still uses mcp.json.",
+  "author": {
+    "name": "Mark Richardson"
+  },
+  "homepage": "https://github.com/mrichgml/Cursor-computer-use",
+  "repository": "https://github.com/mrichgml/Cursor-computer-use",
+  "license": "MIT",
+  "keywords": ["cursor", "windows", "mcp", "computer-use", "desktop", "rider"]
+}
